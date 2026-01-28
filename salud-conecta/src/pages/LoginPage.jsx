@@ -63,7 +63,7 @@ const LoginPage = () => {
         {/* Lado Izquierdo: Ilustración */}
         <div className="hidden md:flex md:w-1/2 p-8 items-center justify-center bg-white">
           <img 
-            src="https://img.freepik.com/vector-gratis/equipo-medicos-diseno-plano_23-2148821858.jpg" 
+            src="https://img.freepik.com/vector-gratis/reserva-citas-telefono-inteligente_23-2148566451.jpg" 
             alt="Doctores" 
             className="w-full object-contain"
           />

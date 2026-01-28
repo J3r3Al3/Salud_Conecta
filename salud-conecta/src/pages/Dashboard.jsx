@@ -44,7 +44,7 @@ const Dashboard = () => {
                         <p className="text-blue-600 mb-6 font-medium tracking-widest uppercase text-xs">- Gestión Médica -</p>
                         <h2 className="text-xl font-bold text-slate-800 mb-6 uppercase tracking-tight">Panel Principal</h2>
                         <img
-                            src="https://img.freepik.com/vector-gratis/equipo-medicos-diseno-plano_23-2148821858.jpg"
+                            src="https://img.freepik.com/vector-gratis/reserva-citas-mujer-telefono-inteligente_23-2148557484.jpg"
                             alt="Equipo Médico"
                             className="w-full max-w-[300px] mx-auto rounded-2xl"
                         />

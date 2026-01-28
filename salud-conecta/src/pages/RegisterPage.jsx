@@ -128,7 +128,7 @@ const RegisterPage = () => {
         {/* Lado Izquierdo: Ilustración */}
         <div className="hidden md:flex md:w-1/2 p-8 items-center justify-center bg-white border-r border-gray-100">
           <img 
-            src="https://img.freepik.com/vector-gratis/equipo-medicos-diseno-plano_23-2148821858.jpg" 
+            src="https://img.freepik.com/vector-gratis/hombre-reservando-cita-telefono-inteligente-ilustrado_23-2148562876.jpg" 
             alt="Doctores SaludConecta" 
             className="w-full object-contain"
           />
